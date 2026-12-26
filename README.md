@@ -1,9 +1,9 @@
 <p align="center"><img src="img/banner.png" alt="ZMlingo: английский бесплатно, без рекламы, подписок и «энергии»"></p>
 
 <p align="center">
-  <a href="https://github.com/ZEEGI-main/zmlingo-app/releases/latest"><img src="https://img.shields.io/github/v/release/ZEEGI-main/zmlingo-app?label=версия&color=FF1F3D&labelColor=161616&style=for-the-badge" alt="Последняя версия"></a>
+  <a href="https://github.com/ZEEGI-main/zmlingo-app/releases/latest"><img src="https://img.shields.io/github/v/release/ZEEGI-main/zmlingo-app?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=FF1F3D&labelColor=161616&style=for-the-badge" alt="Последняя версия"></a>
   <img src="https://img.shields.io/badge/Android-5.0%2B-FF1F3D?labelColor=161616&style=for-the-badge" alt="Android 5.0 и новее">
-  <a href="https://github.com/ZEEGI-main/zmlingo-app/releases"><img src="https://img.shields.io/github/downloads/ZEEGI-main/zmlingo-app/total?label=скачали&color=FF1F3D&labelColor=161616&style=for-the-badge" alt="Сколько раз скачали"></a>
+  <a href="https://github.com/ZEEGI-main/zmlingo-app/releases"><img src="https://img.shields.io/github/downloads/ZEEGI-main/zmlingo-app/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D0%BB%D0%B8&color=FF1F3D&labelColor=161616&style=for-the-badge" alt="Сколько раз скачали"></a>
 </p>
 
 <h3 align="center"><a href="https://github.com/ZEEGI-main/zmlingo-app/releases/latest/download/zmlingo.apk">Скачать APK</a></h3>
