@@ -6,7 +6,9 @@
   <a href="https://github.com/ZEEGI-main/zmlingo-app/releases"><img src="https://img.shields.io/github/downloads/ZEEGI-main/zmlingo-app/total?label=%D1%81%D0%BA%D0%B0%D1%87%D0%B0%D0%BB%D0%B8&color=FF1F3D&labelColor=161616&style=for-the-badge" alt="Сколько раз скачали"></a>
 </p>
 
-<h3 align="center"><a href="https://github.com/ZEEGI-main/zmlingo-app/releases/latest/download/zmlingo.apk">Скачать APK</a></h3>
+<p align="center">
+  <a href="https://github.com/ZEEGI-main/zmlingo-app/releases/latest/download/zmlingo.apk"><img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_APK-FF1F3D?style=for-the-badge&logo=android&logoColor=white" width="340" alt="Скачать APK"></a>
+</p>
 
 ZMlingo учит живому английскому с нуля: сначала слова, потом фразы, потом разговор. Объяснения на русском, уроки работают без интернета.
 
